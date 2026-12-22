@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Srikant Singh | Go Full-Stack, Technical Consultant &amp; Qt/QML Specialist</title>
-  <meta name="description" content="Portfolio of Srikant Singh — Go Technical Consultant, Full-Stack Developer (React, Ionic, Capacitor), and Qt/QML & C/C++ Specialist with 14+ years of experience." />
+  <title>Srikant Singh | GitHub Profile &amp; Portfolio</title>
+  <meta name="description" content="Srikant Singh — Go Full-Stack (React, Ionic, Capacitor) | Go Technical Consultant | Qt/QML & C/C++ Specialist. 14+ years delivering backend microservices, cross-platform apps, and telecom systems." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -16,16 +16,6 @@
           fontFamily: {
             sans: ['Inter', 'system-ui', 'sans-serif'],
             mono: ['JetBrains Mono', 'monospace'],
-          },
-          colors: {
-            brand: {
-              teal: '#14b8a6',
-              cyan: '#06b6d4',
-              blue: '#3b82f6',
-              dark: '#060d18',
-              card: '#0c1627',
-              border: '#1e2f4a',
-            }
           }
         }
       }
@@ -33,27 +23,25 @@
   </script>
   <style>
     body {
-      background-color: #060d18;
-      color: #e2e8f0;
+      background-color: #0d1117;
+      color: #c9d1d9;
       background-image:
-        radial-gradient(circle at 15% 15%, rgba(20, 184, 166, 0.08) 0%, transparent 40%),
-        radial-gradient(circle at 85% 30%, rgba(59, 130, 246, 0.08) 0%, transparent 40%),
-        radial-gradient(circle at 50% 85%, rgba(6, 182, 212, 0.06) 0%, transparent 45%);
+        radial-gradient(circle at 12% 10%, rgba(20, 184, 166, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 88% 25%, rgba(56, 189, 248, 0.07) 0%, transparent 40%);
       background-attachment: fixed;
     }
-    .glass {
-      background: rgba(12, 22, 39, 0.72);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(30, 47, 74, 0.85);
+    .gh-card {
+      background-color: rgba(22, 27, 34, 0.85);
+      border: 1px solid #30363d;
+      backdrop-filter: blur(8px);
     }
-    .glass-hover {
-      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    .gh-card-hover {
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    .glass-hover:hover {
-      transform: translateY(-3px);
-      border-color: rgba(20, 184, 166, 0.45);
-      box-shadow: 0 12px 30px -10px rgba(20, 184, 166, 0.16);
+    .gh-card-hover:hover {
+      transform: translateY(-2px);
+      border-color: #2dd4bf;
+      box-shadow: 0 10px 25px -10px rgba(45, 212, 191, 0.15);
     }
     .gradient-text {
       background: linear-gradient(135deg, #2dd4bf 0%, #38bdf8 55%, #60a5fa 100%);
@@ -61,435 +49,236 @@
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
+    .icon-tile {
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .icon-tile:hover {
+      transform: translateY(-3px) scale(1.06);
+      background-color: rgba(45, 212, 191, 0.1);
+    }
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-teal-500/30 selection:text-teal-200">
 
-  <!-- Navbar -->
-  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-[#060d18]/85 backdrop-blur-md">
-    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-      <a href="#top" class="flex items-center gap-2 font-mono text-lg font-bold tracking-tight text-white">
-        <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-teal-500 to-blue-600 text-sm font-extrabold text-white">SS</span>
-        <span>iamsrikants<span class="text-teal-400">.dev</span></span>
-      </a>
-      <nav class="hidden items-center gap-7 text-sm font-medium text-slate-300 md:flex">
-        <a href="#about" class="transition hover:text-teal-400">About</a>
-        <a href="#skills" class="transition hover:text-teal-400">Skills</a>
-        <a href="#experience" class="transition hover:text-teal-400">Experience</a>
-        <a href="#projects" class="transition hover:text-teal-400">Highlights</a>
-        <a href="#education" class="transition hover:text-teal-400">Education</a>
-        <a href="#contact" class="rounded-lg border border-teal-500/40 bg-teal-500/10 px-4 py-2 text-teal-300 transition hover:bg-teal-500/20">Contact</a>
-      </nav>
-      <a href="#contact" class="rounded-lg border border-teal-500/40 bg-teal-500/10 px-3 py-1.5 text-xs font-medium text-teal-300 md:hidden">Contact</a>
-    </div>
-  </header>
+  <main class="mx-auto max-w-5xl px-5 py-10 sm:px-8 sm:py-14">
 
-  <main id="top">
-    <!-- Hero Section -->
-    <section class="mx-auto max-w-6xl px-6 pb-20 pt-16 md:pb-24 md:pt-24">
-      <div class="grid items-center gap-12 lg:grid-cols-12">
-        <div class="lg:col-span-7">
-          <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/10 px-3.5 py-1.5 text-xs font-medium text-teal-300">
-            <span class="h-2 w-2 animate-pulse rounded-full bg-teal-400"></span>
-            Available for Go Consulting &amp; Full-Stack Projects
-          </div>
-          <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Srikant <span class="gradient-text">Singh</span>
+    <!-- Top README Header Card -->
+    <section class="gh-card rounded-2xl p-6 sm:p-9">
+      <div class="flex flex-col-reverse items-start justify-between gap-8 md:flex-row md:items-center">
+        <div class="flex-1">
+          <h1 class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            Hello there 👋🏻, I'm <span class="gradient-text">Srikant Singh</span>!
           </h1>
-          <p class="mt-4 text-lg font-medium text-slate-200 sm:text-xl">
+          <p class="mt-3 text-base font-semibold text-slate-200 sm:text-lg">
             Go Full-Stack (React, Ionic, Capacitor) &bull; Go Technical Consultant &bull; Qt/QML &amp; C/C++ Specialist
           </p>
-          <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-400">
-            Senior Software Engineer &amp; Technical Architect with <strong class="text-slate-200">14+ years</strong> of experience delivering high-performance backend microservices, cross-platform apps (PWA, Android, iOS), desktop/embedded Qt/QML interfaces, and telecom systems for global brands including <strong class="text-slate-200">Tesla Inc.</strong>, <strong class="text-slate-200">Office Depot</strong>, <strong class="text-slate-200">Panasonic Avionics Corporation (Saudia Airlines)</strong>, and <strong class="text-slate-200">Huawei Technologies</strong>.
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">
+            <em>14+ years delivering high-performance backend microservices, cross-platform apps (PWA, Android, iOS), desktop/embedded GUIs, and telecom systems.</em>
           </p>
 
-          <div class="mt-8 flex flex-wrap items-center gap-4">
-            <a href="mailto:iamsrikants@gmail.com" class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-teal-500 to-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-teal-500/20 transition hover:opacity-95">
-              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-              Hire / Email Me
-            </a>
-            <a href="#experience" class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900/60 px-6 py-3 text-sm font-semibold text-slate-200 transition hover:border-teal-500/50 hover:text-teal-300">
-              View Experience
-            </a>
-            <a href="https://github.com/iamsrikants" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-900/40 px-4 py-3 text-sm font-medium text-slate-300 transition hover:border-slate-600 hover:text-white">
-              GitHub
-            </a>
-            <a href="https://www.linkedin.com/in/mrsrikantsingh/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-900/40 px-4 py-3 text-sm font-medium text-slate-300 transition hover:border-slate-600 hover:text-white">
-              LinkedIn
-            </a>
+          <!-- Current Freelance -->
+          <div class="mt-5 rounded-xl border border-teal-500/25 bg-teal-500/5 p-4 text-sm text-slate-300">
+            <p class="font-medium text-white">
+              💼 <strong>Go Technical Consultant &amp; Full-Stack Engineer (Freelance)</strong>
+            </p>
+            <p class="mt-1 text-slate-400">
+              Clients: Tesla Inc., Office Depot, Metacaloric, Bluegen, iServeU, MarriageDuniya
+            </p>
+            <p class="mt-2">
+              Open for freelance &amp; consulting work? Reach out via
+              <a href="mailto:iamsrikants@gmail.com" class="font-medium text-teal-400 underline decoration-teal-500/40 underline-offset-4 hover:text-teal-300">iamsrikants@gmail.com</a>!
+            </p>
           </div>
 
-          <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-400">
-            <span class="inline-flex items-center gap-1.5">
-              <svg class="h-4 w-4 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-              Bhubaneswar, Odisha, India
-            </span>
-            <span class="inline-flex items-center gap-1.5">
-              <svg class="h-4 w-4 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-              +91-9922711461
-            </span>
+          <!-- Past Roles -->
+          <ul class="mt-5 space-y-1.5 text-sm text-slate-300">
+            <li>🏗️ Technical Architect at <a href="https://ascendion.com/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">Ascendion Digital Solutions</a> <span class="text-slate-400">(formerly Collabera Technologies | Client: Infosys / Panasonic Avionics Corporation — Saudia Airlines IFES)</span></li>
+            <li>💻 Senior Software Engineer at Scaledge <span class="text-slate-400">(formerly</span> <a href="https://www.perfectvips.com/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">PerfectVIPs Techno Solutions</a><span class="text-slate-400">)</span></li>
+            <li>💻 Senior Software Engineer at <a href="https://www.u2opiamobile.com/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">U2opia Mobile</a></li>
+            <li>💻 Software Engineer at <a href="http://www.ionidea.com/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">Ionidea Interactive</a> <span class="text-slate-400">(Client: Huawei Technologies)</span></li>
+          </ul>
+        </div>
+
+        <div class="shrink-0 self-center md:self-auto">
+          <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Developer waving" class="w-44 rounded-xl border border-slate-700/60 bg-slate-900/50 sm:w-56" />
+        </div>
+      </div>
+
+      <!-- Badges Row: Reach Me -->
+      <div class="mt-7 border-t border-slate-800 pt-6">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p class="mb-2 text-xs font-semibold uppercase tracking-wider text-slate-400">📫 Reach me</p>
+            <div class="flex flex-wrap items-center gap-2">
+              <a href="https://www.linkedin.com/in/mrsrikantsingh/" target="_blank" rel="noopener noreferrer">
+                <img src="https://img.shields.io/badge/-mrsrikantsingh-blue?style=flat-square&logo=Linkedin&logoColor=white" alt="LinkedIn" />
+              </a>
+              <a href="https://twitter.com/mrsrikantsingh" target="_blank" rel="noopener noreferrer">
+                <img src="https://img.shields.io/twitter/follow/mrsrikantsingh?style=social" alt="Twitter" />
+              </a>
+              <a href="https://github.com/iamsrikants" target="_blank" rel="noopener noreferrer">
+                <img src="https://img.shields.io/github/followers/iamsrikants?label=follow&style=social" alt="GitHub" />
+              </a>
+              <a href="https://iamsrikants.github.io/" target="_blank" rel="noopener noreferrer">
+                <img src="https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white" alt="Website" />
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <p class="mb-2 text-xs font-semibold uppercase tracking-wider text-slate-400">💞️ Profile Stats</p>
+            <div class="flex flex-wrap items-center gap-2">
+              <img src="https://visitor-badge.laobi.icu/badge?page_id=iamsrikants" alt="Visitors" />
+              <img src="https://visitcount.itsvg.in/api?id=iamsrikants&label=Profile%20Views&color=3&icon=1&pretty=true" alt="Profile Views" />
+              <a href="https://github.com/ellerbrock/open-source-badge/" target="_blank" rel="noopener noreferrer">
+                <img src="https://badges.frapsoft.com/os/v1/open-source.svg?v=102" alt="Open Source Love" />
+              </a>
+              <img alt="Stars" src="https://img.shields.io/github/stars/iamsrikants/iamsrikants?style=flat-square&labelColor=343b41" />
+              <img alt="Forks" src="https://img.shields.io/github/forks/iamsrikants/iamsrikants?style=flat-square&labelColor=343b41" />
+            </div>
           </div>
         </div>
 
-        <!-- Code Profile Card -->
-        <div class="lg:col-span-5">
-          <div class="glass overflow-hidden rounded-2xl shadow-2xl">
-            <div class="flex items-center justify-between border-b border-slate-800 bg-slate-900/70 px-4 py-3">
-              <div class="flex items-center gap-2">
-                <span class="h-3 w-3 rounded-full bg-rose-500/80"></span>
-                <span class="h-3 w-3 rounded-full bg-amber-400/80"></span>
-                <span class="h-3 w-3 rounded-full bg-emerald-400/80"></span>
-              </div>
-              <span class="font-mono text-xs text-slate-400">profile.go</span>
-            </div>
-            <pre class="overflow-x-auto p-5 font-mono text-xs leading-6 text-slate-300"><code><span class="text-blue-400">package</span> srikant_singh
+        <div class="mt-4 flex flex-wrap items-center gap-2">
+          <span class="mr-1 text-xs font-semibold uppercase tracking-wider text-slate-400">🌱 Coding Activity:</span>
+          <img src="http://img.shields.io/badge/Code%20Time-2%2C178%20hrs%2041%20mins-blue" alt="Code Time" />
+          <img src="https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.7%20million%20lines%20of%20code-blue" alt="Lines of code" />
+        </div>
 
-<span class="text-blue-400">var</span> Profile = <span class="text-blue-400">map</span>[<span class="text-teal-300">string</span>]<span class="text-teal-300">any</span>{
-  <span class="text-amber-300">"experience"</span>: <span class="text-emerald-300">"14+ years"</span>,
-  <span class="text-amber-300">"backend"</span>:    []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"Go"</span>, <span class="text-emerald-300">"gRPC"</span>, <span class="text-emerald-300">"GraphQL"</span>, <span class="text-emerald-300">"Kafka"</span>},
-  <span class="text-amber-300">"frontend"</span>:   []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"React"</span>, <span class="text-emerald-300">"Ionic"</span>, <span class="text-emerald-300">"Capacitor"</span>},
-  <span class="text-amber-300">"systems"</span>:    []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"C/C++"</span>, <span class="text-emerald-300">"Qt5/Qt6"</span>, <span class="text-emerald-300">"QML"</span>},
-  <span class="text-amber-300">"cloud"</span>:      []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"AWS"</span>, <span class="text-emerald-300">"GCP"</span>, <span class="text-emerald-300">"Azure"</span>, <span class="text-emerald-300">"K8s"</span>},
-  <span class="text-amber-300">"databases"</span>:  []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"PostgreSQL"</span>, <span class="text-emerald-300">"PostGIS"</span>, <span class="text-emerald-300">"Redis"</span>},
-  <span class="text-amber-300">"email"</span>:      <span class="text-emerald-300">"iamsrikants@gmail.com"</span>,
+        <div class="mt-5 flex items-center gap-3 text-sm text-slate-300">
+          <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32" alt="Hi" />
+          <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to connect!</b> :)</em>
+        </div>
+      </div>
+    </section>
+
+    <!-- A Little More About Me (Go Code Block) -->
+    <section class="mt-8">
+      <div class="mb-4 flex items-center gap-3">
+        <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="36" alt="Code" />
+        <h2 class="text-xl font-bold text-white sm:text-2xl">A little more about me...</h2>
+      </div>
+      <div class="gh-card overflow-hidden rounded-2xl">
+        <div class="flex items-center justify-between border-b border-slate-800 bg-[#161b22] px-4 py-2.5">
+          <div class="flex items-center gap-2">
+            <span class="h-3 w-3 rounded-full bg-rose-500/80"></span>
+            <span class="h-3 w-3 rounded-full bg-amber-400/80"></span>
+            <span class="h-3 w-3 rounded-full bg-emerald-400/80"></span>
+          </div>
+          <span class="font-mono text-xs text-slate-400">srikant_singh.go</span>
+        </div>
+        <pre class="overflow-x-auto p-5 font-mono text-xs leading-6 text-slate-300 sm:text-[13px]"><code><span class="text-blue-400">package</span> srikant_singh
+
+<span class="text-blue-400">import</span> (
+	<span class="text-emerald-300">"github.com/iamsrikants"</span>
+	<span class="text-emerald-300">"linkedin.com/in/mrsrikantsingh"</span>
+	<span class="text-emerald-300">"stackoverflow.com/users/22067410/srikant-singh"</span>
+	<span class="text-emerald-300">"medium.com/@iamsrikants"</span>
+	<span class="text-emerald-300">"twitter.com/mrsrikantsingh"</span>
+)
+
+<span class="text-blue-400">const</span> Profile = <span class="text-blue-400">map</span>[<span class="text-teal-300">string</span>]<span class="text-teal-300">any</span>{
+	<span class="text-amber-300">"location"</span>:        <span class="text-emerald-300">"Bhubaneswar, Odisha, India"</span>,
+	<span class="text-amber-300">"experience"</span>:      <span class="text-emerald-300">"14+ years"</span>,
+	<span class="text-amber-300">"specializations"</span>: []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"Go Full-Stack"</span>, <span class="text-emerald-300">"React / Ionic / Capacitor"</span>, <span class="text-emerald-300">"Qt/QML"</span>, <span class="text-emerald-300">"C/C++"</span>, <span class="text-emerald-300">"Security-First Engineering"</span>, <span class="text-emerald-300">"Process Automation"</span>},
+	<span class="text-amber-300">"languages"</span>:       []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"Go"</span>, <span class="text-emerald-300">"C"</span>, <span class="text-emerald-300">"C++11/14/17"</span>, <span class="text-emerald-300">"QML"</span>, <span class="text-emerald-300">"TypeScript"</span>, <span class="text-emerald-300">"JavaScript (ES6+)"</span>, <span class="text-emerald-300">"Python"</span>, <span class="text-emerald-300">"Shell"</span>, <span class="text-emerald-300">"SQL"</span>, <span class="text-emerald-300">"HTML5"</span>, <span class="text-emerald-300">"CSS3/SCSS"</span>},
+	<span class="text-amber-300">"backend"</span>:         []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"Microservices"</span>, <span class="text-emerald-300">"REST APIs"</span>, <span class="text-emerald-300">"gRPC"</span>, <span class="text-emerald-300">"GraphQL"</span>, <span class="text-emerald-300">"Gin"</span>, <span class="text-emerald-300">"Mux"</span>, <span class="text-emerald-300">"net/http"</span>, <span class="text-emerald-300">"JWT/OAuth2"</span>, <span class="text-emerald-300">"Goroutines &amp; Channels"</span>},
+	<span class="text-amber-300">"frontendAndGUI"</span>:  []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"React"</span>, <span class="text-emerald-300">"Ionic React"</span>, <span class="text-emerald-300">"Capacitor (PWA, Android, iOS)"</span>, <span class="text-emerald-300">"Qt5/Qt6"</span>, <span class="text-emerald-300">"Qt Quick (QML)"</span>, <span class="text-emerald-300">"Signals &amp; Slots"</span>},
+	<span class="text-amber-300">"databases"</span>:       []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"PostgreSQL"</span>, <span class="text-emerald-300">"PostGIS"</span>, <span class="text-emerald-300">"MongoDB"</span>, <span class="text-emerald-300">"SQLite"</span>, <span class="text-emerald-300">"MySQL"</span>, <span class="text-emerald-300">"MariaDB"</span>, <span class="text-emerald-300">"Cassandra"</span>, <span class="text-emerald-300">"Redis"</span>, <span class="text-emerald-300">"Memcached"</span>},
+	<span class="text-amber-300">"messaging"</span>:       []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"Apache Kafka"</span>, <span class="text-emerald-300">"RabbitMQ"</span>, <span class="text-emerald-300">"ActiveMQ"</span>},
+	<span class="text-amber-300">"cloudAndStorage"</span>: []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"AWS (ECS, EKS, Lambda, Fargate)"</span>, <span class="text-emerald-300">"GCP (GCS)"</span>, <span class="text-emerald-300">"Microsoft Azure"</span>, <span class="text-emerald-300">"Docker"</span>, <span class="text-emerald-300">"Kubernetes"</span>, <span class="text-emerald-300">"S3-Compatible (RustFS)"</span>},
+	<span class="text-amber-300">"cicdAndTesting"</span>:  []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"GitHub Actions"</span>, <span class="text-emerald-300">"Fastlane"</span>, <span class="text-emerald-300">"Jenkins"</span>, <span class="text-emerald-300">"GitLab CI/CD"</span>, <span class="text-emerald-300">"TDD"</span>, <span class="text-emerald-300">"GoMock"</span>, <span class="text-emerald-300">"Testify"</span>, <span class="text-emerald-300">"GTest"</span>, <span class="text-emerald-300">"CppUnit"</span>, <span class="text-emerald-300">"GDB"</span>, <span class="text-emerald-300">"Valgrind"</span>},
+	<span class="text-amber-300">"tools"</span>:           []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"Git"</span>, <span class="text-emerald-300">"VS Code"</span>, <span class="text-emerald-300">"Qt Creator"</span>, <span class="text-emerald-300">"CMake"</span>, <span class="text-emerald-300">"Qbs"</span>, <span class="text-emerald-300">"Android Studio"</span>, <span class="text-emerald-300">"Xcode"</span>, <span class="text-emerald-300">"Postman"</span>, <span class="text-emerald-300">"GraphiQL"</span>, <span class="text-emerald-300">"JIRA"</span>},
+	<span class="text-amber-300">"os"</span>:              []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"Linux (Ubuntu, CentOS)"</span>, <span class="text-emerald-300">"macOS"</span>, <span class="text-emerald-300">"Windows"</span>},
+}
+
+<span class="text-blue-400">func</span> <span class="text-sky-300">AboutMe</span>() <span class="text-blue-400">map</span>[<span class="text-teal-300">string</span>]<span class="text-teal-300">any</span> {
+	<span class="text-blue-400">return</span> <span class="text-blue-400">map</span>[<span class="text-teal-300">string</span>]<span class="text-teal-300">any</span>{
+		<span class="text-amber-300">"pronouns"</span>:   <span class="text-emerald-300">"He / Him"</span>,
+		<span class="text-amber-300">"askMeAbout"</span>: []<span class="text-teal-300">string</span>{<span class="text-emerald-300">"Go Microservices"</span>, <span class="text-emerald-300">"Ionic/React/Capacitor Apps"</span>, <span class="text-emerald-300">"Qt/QML &amp; C++"</span>, <span class="text-emerald-300">"Cloud Architecture"</span>, <span class="text-emerald-300">"System Design"</span>},
+		<span class="text-amber-300">"funFact"</span>:    <span class="text-emerald-300">"There are two ways to write error-free programs; only the third one works."</span>,
+	}
 }</code></pre>
-          </div>
+      </div>
+    </section>
 
-          <div class="mt-5 grid grid-cols-3 gap-3 text-center">
-            <div class="glass rounded-xl p-4">
-              <div class="text-2xl font-extrabold text-teal-400">14+</div>
-              <div class="mt-1 text-xs text-slate-400">Years Exp.</div>
-            </div>
-            <div class="glass rounded-xl p-4">
-              <div class="text-2xl font-extrabold text-sky-400">6+</div>
-              <div class="mt-1 text-xs text-slate-400">Enterprise Brands</div>
-            </div>
-            <div class="glass rounded-xl p-4">
-              <div class="text-2xl font-extrabold text-blue-400">3</div>
-              <div class="mt-1 text-xs text-slate-400">Core Stacks</div>
-            </div>
-          </div>
+    <!-- Languages, Frameworks & Tools -->
+    <section class="mt-8">
+      <h2 class="mb-4 text-xl font-bold text-white sm:text-2xl">🛠️ Languages, Frameworks &amp; Tools</h2>
+      <div class="gh-card rounded-2xl p-6">
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="https://go.dev/" target="_blank" rel="noopener noreferrer" title="Go" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="Go" class="h-9 w-9" /></a>
+          <a href="https://www.cprogramming.com/" target="_blank" rel="noopener noreferrer" title="C" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" class="h-9 w-9" /></a>
+          <a href="https://isocpp.org/" target="_blank" rel="noopener noreferrer" title="C++" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" class="h-9 w-9" /></a>
+          <a href="https://www.qt.io/" target="_blank" rel="noopener noreferrer" title="Qt" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/qt/qt-original.svg" alt="Qt" class="h-9 w-9" /></a>
+          <a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer" title="TypeScript" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" class="h-9 w-9" /></a>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" title="JavaScript" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" class="h-9 w-9" /></a>
+          <a href="https://www.python.org" target="_blank" rel="noopener noreferrer" title="Python" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" class="h-9 w-9" /></a>
+          <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noopener noreferrer" title="Bash" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" class="h-9 w-9" /></a>
+          <a href="https://www.w3.org/html/" target="_blank" rel="noopener noreferrer" title="HTML5" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" class="h-9 w-9" /></a>
+          <a href="https://www.w3.org/Style/CSS/" target="_blank" rel="noopener noreferrer" title="CSS3" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" class="h-9 w-9" /></a>
+          <a href="https://reactjs.org/" target="_blank" rel="noopener noreferrer" title="React" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" class="h-9 w-9" /></a>
+          <a href="https://ionicframework.com/" target="_blank" rel="noopener noreferrer" title="Ionic" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ionic/ionic-original.svg" alt="Ionic" class="h-9 w-9" /></a>
+          <a href="https://capacitorjs.com/" target="_blank" rel="noopener noreferrer" title="Capacitor" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/capacitor/capacitor-original.svg" alt="Capacitor" class="h-9 w-9" /></a>
+          <a href="https://grpc.io/" target="_blank" rel="noopener noreferrer" title="gRPC" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grpc/grpc-plain.svg" alt="gRPC" class="h-9 w-9" /></a>
+          <a href="https://graphql.org" target="_blank" rel="noopener noreferrer" title="GraphQL" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="GraphQL" class="h-9 w-9" /></a>
+          <a href="https://kafka.apache.org/" target="_blank" rel="noopener noreferrer" title="Apache Kafka" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="Kafka" class="h-9 w-9 invert" /></a>
+          <a href="https://www.rabbitmq.com/" target="_blank" rel="noopener noreferrer" title="RabbitMQ" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="RabbitMQ" class="h-9 w-9" /></a>
+          <a href="https://www.postgresql.org" target="_blank" rel="noopener noreferrer" title="PostgreSQL" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" class="h-9 w-9" /></a>
+          <a href="https://www.mongodb.com/" target="_blank" rel="noopener noreferrer" title="MongoDB" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" class="h-9 w-9" /></a>
+          <a href="https://www.sqlite.org/" target="_blank" rel="noopener noreferrer" title="SQLite" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" class="h-9 w-9" /></a>
+          <a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer" title="MySQL" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" class="h-9 w-9" /></a>
+          <a href="https://mariadb.org/" target="_blank" rel="noopener noreferrer" title="MariaDB" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mariadb/mariadb-original.svg" alt="MariaDB" class="h-9 w-9" /></a>
+          <a href="https://redis.io" target="_blank" rel="noopener noreferrer" title="Redis" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="Redis" class="h-9 w-9" /></a>
+          <a href="https://aws.amazon.com" target="_blank" rel="noopener noreferrer" title="AWS" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" class="h-9 w-9" /></a>
+          <a href="https://cloud.google.com" target="_blank" rel="noopener noreferrer" title="Google Cloud" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="GCP" class="h-9 w-9" /></a>
+          <a href="https://azure.microsoft.com/" target="_blank" rel="noopener noreferrer" title="Microsoft Azure" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" class="h-9 w-9" /></a>
+          <a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer" title="Docker" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" class="h-9 w-9" /></a>
+          <a href="https://kubernetes.io" target="_blank" rel="noopener noreferrer" title="Kubernetes" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" class="h-9 w-9" /></a>
+          <a href="https://github.com/features/actions" target="_blank" rel="noopener noreferrer" title="GitHub Actions" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" class="h-9 w-9" /></a>
+          <a href="https://www.jenkins.io" target="_blank" rel="noopener noreferrer" title="Jenkins" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" class="h-9 w-9" /></a>
+          <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer" title="Git" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" class="h-9 w-9" /></a>
+          <a href="https://postman.com" target="_blank" rel="noopener noreferrer" title="Postman" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" class="h-9 w-9" /></a>
+          <a href="https://www.linux.org/" target="_blank" rel="noopener noreferrer" title="Linux" class="icon-tile rounded-xl border border-slate-800 bg-slate-900/60 p-2.5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" class="h-9 w-9" /></a>
         </div>
       </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="mx-auto max-w-6xl px-6 py-14">
-      <div class="glass rounded-2xl p-8 md:p-10">
-        <h2 class="text-2xl font-bold text-white sm:text-3xl">Professional <span class="gradient-text">Summary</span></h2>
-        <p class="mt-4 text-base leading-relaxed text-slate-300">
-          Go Technical Consultant, Full-Stack Developer &amp; Senior Software Engineer with a B.Tech in Computer Science and 14+ years of experience delivering high-performance backend, cross-platform, and telecom systems. Core expertise in <strong class="text-white">Go (Golang) microservices</strong> paired with <strong class="text-white">React, Ionic React, and Capacitor</strong> (PWA, Android, iOS), alongside deep production experience in <strong class="text-white">C/C++, Qt/QML</strong> desktop and embedded interfaces, and high-throughput text-based USSD platforms.
-        </p>
-        <p class="mt-3 text-base leading-relaxed text-slate-300">
-          Proven track record in security-first engineering, intelligent process automation, end-to-end custom software delivery, and UI/UX adaptation across cloud-native architectures (Docker, Kubernetes, AWS, GCP, Azure) and distributed messaging/caching (Kafka, RabbitMQ, ActiveMQ, Redis, Memcached).
-        </p>
+    <!-- GitHub Stats & Coding Illustration -->
+    <section class="mt-8 grid gap-6 md:grid-cols-12">
+      <div class="gh-card flex flex-col items-center justify-center rounded-2xl p-5 md:col-span-7">
+        <img src="https://github-readme-stats.vercel.app/api?username=iamsrikants&show_icons=true&theme=gotham" alt="Srikant Singh GitHub Stats" class="w-full max-w-md rounded-lg" />
+        <div class="mt-5 w-full border-t border-slate-800 pt-4 text-center">
+          <h3 class="mb-2 text-sm font-semibold text-slate-200">📊 This week I spent my time on</h3>
+          <img src="https://github-readme-stats-taupe-two.vercel.app/api/wakatime?username=iamsrikants&hide_title=true&hide_border=true&langs_count=5&bg_color=00000000&text_color=777" alt="WakaTime stats" class="mx-auto max-w-full" />
+        </div>
+      </div>
+      <div class="gh-card flex items-center justify-center rounded-2xl p-5 md:col-span-5">
+        <img src="https://github.com/iamsrikants/iamsrikants/blob/main/code.gif?raw=true" alt="Coding Illustration" class="max-h-72 rounded-xl object-contain" />
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="mx-auto max-w-6xl px-6 py-14">
-      <div class="mb-10">
-        <h2 class="text-2xl font-bold text-white sm:text-3xl">Technical <span class="gradient-text">Skills</span></h2>
-        <p class="mt-2 text-sm text-slate-400">Full-stack, systems, cloud-native, and cross-platform capabilities.</p>
-      </div>
-
-      <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-        <!-- Card 1 -->
-        <div class="glass glass-hover rounded-2xl p-6">
-          <h3 class="text-sm font-semibold uppercase tracking-wider text-teal-400">Languages</h3>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Go (Golang)</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">C</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">C++11/14/17</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">QML</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">TypeScript</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">JavaScript (ES6+)</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Python</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">UNIX Shell</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">SQL</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">HTML5 / CSS3 / SCSS</span>
-          </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="glass glass-hover rounded-2xl p-6">
-          <h3 class="text-sm font-semibold uppercase tracking-wider text-sky-400">Backend &amp; Microservices</h3>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Microservices</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">RESTful APIs</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">gRPC</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">GraphQL</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Gin / Mux / net/http</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Goroutines &amp; Channels</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">JWT / OAuth2</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">HLD / LLD &amp; OOAD</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">GoF Design Patterns</span>
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="glass glass-hover rounded-2xl p-6">
-          <h3 class="text-sm font-semibold uppercase tracking-wider text-blue-400">Frontend, Mobile &amp; GUI</h3>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">React</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Ionic React</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Capacitor (PWA/Android/iOS)</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Adaptive UI (IonSplitPane/IonTabs)</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Service Workers</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Qt5 / Qt6</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Qt Quick (QML)</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Qt Creator / Qbs / CMake</span>
-          </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="glass glass-hover rounded-2xl p-6">
-          <h3 class="text-sm font-semibold uppercase tracking-wider text-teal-400">Databases &amp; Caching</h3>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">PostgreSQL</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">PostGIS</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">MongoDB</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">SQLite</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">MySQL / MariaDB</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Cassandra</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">i2000 (Oracle-based)</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Redis</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Memcached</span>
-          </div>
-        </div>
-
-        <!-- Card 5 -->
-        <div class="glass glass-hover rounded-2xl p-6">
-          <h3 class="text-sm font-semibold uppercase tracking-wider text-sky-400">Cloud, Messaging &amp; Storage</h3>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">AWS (ECS/EKS/Lambda/Fargate)</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">GCP / GCS</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Microsoft Azure</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Docker / Kubernetes</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Apache Kafka</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">RabbitMQ / ActiveMQ</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">S3-Compatible (RustFS)</span>
-          </div>
-        </div>
-
-        <!-- Card 6 -->
-        <div class="glass glass-hover rounded-2xl p-6">
-          <h3 class="text-sm font-semibold uppercase tracking-wider text-blue-400">CI/CD, Testing &amp; Tools</h3>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">GitHub Actions</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Fastlane</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Jenkins / GitLab CI/CD</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">TDD / GoMock / Testify</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">GTest / CppUnit</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">GDB / Valgrind / Gprof / Gcov</span>
-            <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-xs text-slate-200">Git / VS Code / JIRA</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="mx-auto max-w-6xl px-6 py-14">
-      <div class="mb-10">
-        <h2 class="text-2xl font-bold text-white sm:text-3xl">Technical <span class="gradient-text">Experience</span></h2>
-        <p class="mt-2 text-sm text-slate-400">14+ years delivering production software across global enterprises and startups.</p>
-      </div>
-
-      <div class="relative space-y-6 border-l border-slate-800 pl-6 md:pl-8">
-        <!-- Role 1 -->
-        <article class="glass glass-hover relative rounded-2xl p-6 md:p-7">
-          <span class="absolute -left-[33px] top-7 h-3.5 w-3.5 rounded-full border-2 border-[#060d18] bg-teal-400 md:-left-[41px]"></span>
-          <div class="flex flex-wrap items-start justify-between gap-2">
-            <div>
-              <h3 class="text-xl font-bold text-white">Go Technical Consultant &amp; Full-Stack Engineer (Freelance)</h3>
-              <p class="mt-1 text-sm font-medium text-teal-400">Clients: Tesla Inc., Office Depot, Metacaloric, Bluegen, iServeU, MarriageDuniya</p>
-            </div>
-            <span class="rounded-full border border-teal-500/30 bg-teal-500/10 px-3 py-1 font-mono text-xs text-teal-300">June 2022 – Present</span>
-          </div>
-          <ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-300">
-            <li>Designed and delivered Go (Golang) microservices and cross-platform apps, including the <strong class="text-white">Auth Platform Automation Service (Tesla Inc.)</strong>, <strong class="text-white">Loyalty Member Reference Module (Office Depot)</strong>, Metacaloric &amp; Bluegen (Web/PWA/Android/iOS), MarriageDuniya (Web/Android), and fintech solutions (iServeU).</li>
-            <li>Built end-to-end PWA, Android, and iOS applications using <strong class="text-white">React, Ionic React, and Capacitor</strong> with adaptive platform layouts (desktop/PWA side-drawer and native mobile bottom tabs).</li>
-            <li>Architected scalable backend services with Go, Gin, gRPC, GraphQL, and REST APIs; practiced TDD with GoMock and Testify.</li>
-            <li>Containerized and deployed cloud-native services using Docker and Kubernetes across AWS, GCP, and Azure with automated CI/CD pipelines.</li>
-          </ul>
-        </article>
-
-        <!-- Role 2 -->
-        <article class="glass glass-hover relative rounded-2xl p-6 md:p-7">
-          <span class="absolute -left-[33px] top-7 h-3.5 w-3.5 rounded-full border-2 border-[#060d18] bg-sky-400 md:-left-[41px]"></span>
-          <div class="flex flex-wrap items-start justify-between gap-2">
-            <div>
-              <h3 class="text-xl font-bold text-white">Technical Architect</h3>
-              <p class="mt-1 text-sm font-medium text-sky-400">Ascendion Digital Solutions (formerly Collabera Technologies) &bull; Client: Infosys / Panasonic Avionics Corporation</p>
-            </div>
-            <span class="rounded-full border border-slate-700 bg-slate-800/80 px-3 py-1 font-mono text-xs text-slate-300">June 2021 – June 2022</span>
-          </div>
-          <p class="mt-2 text-xs font-medium uppercase tracking-wider text-slate-400">Project: In-Flight Entertainment System (IFES), Saudia Airlines</p>
-          <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-300">
-            <li>Designed system architecture for eX3 and X-Series In-Flight Entertainment Systems (IFES) for Panasonic Avionics Corporation and Saudia Airlines, enabling smooth 4K/2K video playback and high-bitrate audio.</li>
-            <li>Led and mentored a 5-member engineering team delivering modular <strong class="text-white">C++ and Qt/QML (Qt Quick)</strong> UI and backend components across eX1, eX2, and eX3 hardware platforms.</li>
-            <li>Coordinated directly with Etihad Airways and Qatar Airways development teams to align integrations and streamline releases.</li>
-          </ul>
-        </article>
-
-        <!-- Role 3 -->
-        <article class="glass glass-hover relative rounded-2xl p-6 md:p-7">
-          <span class="absolute -left-[33px] top-7 h-3.5 w-3.5 rounded-full border-2 border-[#060d18] bg-blue-400 md:-left-[41px]"></span>
-          <div class="flex flex-wrap items-start justify-between gap-2">
-            <div>
-              <h3 class="text-xl font-bold text-white">Senior Software Engineer</h3>
-              <p class="mt-1 text-sm font-medium text-blue-400">Scaledge (formerly PerfectVIPs Techno Solutions, Bengaluru)</p>
-            </div>
-            <span class="rounded-full border border-slate-700 bg-slate-800/80 px-3 py-1 font-mono text-xs text-slate-300">Nov 2017 – Apr 2020</span>
-          </div>
-          <p class="mt-2 text-xs font-medium uppercase tracking-wider text-slate-400">Project: PvIPs-Auto Test Professional (ATP)</p>
-          <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-300">
-            <li>Led GUI layout wireframing, UX flow optimization, and HLD/LLD for the ATP desktop application built with <strong class="text-white">Qt and C++</strong>.</li>
-            <li>Engineered RESTful API microservices in <strong class="text-white">Go (Golang / Gin)</strong> to orchestrate APB, AHB, AXI, ENET, USB, and PCIe verification flows with RabbitMQ and Memcached.</li>
-            <li>Integrated embedded SQLite for test suite management and served as SME for cross-platform compilation, Docker containerization, and AWS client-server deployments.</li>
-          </ul>
-        </article>
-
-        <!-- Role 4 -->
-        <article class="glass glass-hover relative rounded-2xl p-6 md:p-7">
-          <span class="absolute -left-[33px] top-7 h-3.5 w-3.5 rounded-full border-2 border-[#060d18] bg-teal-500 md:-left-[41px]"></span>
-          <div class="flex flex-wrap items-start justify-between gap-2">
-            <div>
-              <h3 class="text-xl font-bold text-white">Senior Software Engineer</h3>
-              <p class="mt-1 text-sm font-medium text-teal-400">U2opia Mobile (Gurugram)</p>
-            </div>
-            <span class="rounded-full border border-slate-700 bg-slate-800/80 px-3 py-1 font-mono text-xs text-slate-300">July 2015 – Jan 2017</span>
-          </div>
-          <p class="mt-2 text-xs font-medium uppercase tracking-wider text-slate-400">Projects: Facebook &amp; Twitter USSD, Notification Scheduler</p>
-          <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-300">
-            <li>Designed and built core MM components and the Notification Scheduler using <strong class="text-white">C++11/14</strong> and the State design pattern for high-volume, text-based USSD messaging platforms.</li>
-            <li>Built interactive Facebook &amp; Twitter USSD features and managed high-throughput queues using Redis, Memcached, and ActiveMQ.</li>
-            <li>Contributed to the MongoDB and Cassandra Facebook Central Notification revamp and profiled memory/performance with GDB, Valgrind, Gprof, and Gcov.</li>
-          </ul>
-        </article>
-
-        <!-- Role 5 -->
-        <article class="glass glass-hover relative rounded-2xl p-6 md:p-7">
-          <span class="absolute -left-[33px] top-7 h-3.5 w-3.5 rounded-full border-2 border-[#060d18] bg-slate-400 md:-left-[41px]"></span>
-          <div class="flex flex-wrap items-start justify-between gap-2">
-            <div>
-              <h3 class="text-xl font-bold text-white">Software Engineer</h3>
-              <p class="mt-1 text-sm font-medium text-slate-300">Ionidea Interactive &bull; Client: Huawei Technologies, Bengaluru</p>
-            </div>
-            <span class="rounded-full border border-slate-700 bg-slate-800/80 px-3 py-1 font-mono text-xs text-slate-300">June 2012 – July 2015</span>
-          </div>
-          <p class="mt-2 text-xs font-medium uppercase tracking-wider text-slate-400">Projects: NGIN Virtual Private Network, Huawei-Viscon, RCS</p>
-          <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-300">
-            <li>Authored HLD/LLD specifications and implemented C/C++ telecom modules using Singleton and Prototype design patterns.</li>
-            <li>Automated process monitoring with UNIX shell scripts and executed unit testing using CppUnit.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <!-- Highlight Projects / Engagements -->
-    <section id="projects" class="mx-auto max-w-6xl px-6 py-14">
-      <div class="mb-10">
-        <h2 class="text-2xl font-bold text-white sm:text-3xl">Highlight <span class="gradient-text">Engagements &amp; Projects</span></h2>
-        <p class="mt-2 text-sm text-slate-400">Selected client deliveries and open-source repositories.</p>
-      </div>
-
-      <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-        <div class="glass glass-hover rounded-2xl p-6">
-          <div class="flex items-center justify-between">
-            <span class="rounded-md bg-teal-500/15 px-2.5 py-1 text-xs font-medium text-teal-300">Tesla Inc.</span>
-            <span class="font-mono text-xs text-slate-500">Go &bull; Microservices</span>
-          </div>
-          <h3 class="mt-4 text-lg font-bold text-white">Auth Platform Automation Service</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400">Designed and delivered high-performance Go microservices and automation workflows with TDD (GoMock/Testify) and cloud-native containerization.</p>
-        </div>
-
-        <div class="glass glass-hover rounded-2xl p-6">
-          <div class="flex items-center justify-between">
-            <span class="rounded-md bg-sky-500/15 px-2.5 py-1 text-xs font-medium text-sky-300">Office Depot</span>
-            <span class="font-mono text-xs text-slate-500">Go &bull; APIs</span>
-          </div>
-          <h3 class="mt-4 text-lg font-bold text-white">Loyalty Member Reference Module</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400">Built scalable backend services and API integrations supporting enterprise loyalty member workflows with high availability.</p>
-        </div>
-
-        <div class="glass glass-hover rounded-2xl p-6">
-          <div class="flex items-center justify-between">
-            <span class="rounded-md bg-blue-500/15 px-2.5 py-1 text-xs font-medium text-blue-300">Panasonic / Saudia</span>
-            <span class="font-mono text-xs text-slate-500">C++ &bull; Qt/QML</span>
-          </div>
-          <h3 class="mt-4 text-lg font-bold text-white">In-Flight Entertainment System (IFES)</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400">Architected eX3 and X-Series IFES media platforms enabling 4K/2K playback and high-bitrate audio across airline hardware.</p>
-        </div>
-
-        <a href="https://github.com/iamsrikants/realtime-chat-go-react" target="_blank" rel="noopener noreferrer" class="glass glass-hover block rounded-2xl p-6">
-          <div class="flex items-center justify-between">
-            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-300">Open Source</span>
-            <span class="font-mono text-xs text-teal-400">GitHub &nearr;</span>
-          </div>
-          <h3 class="mt-4 text-lg font-bold text-white">realtime-chat-go-react</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400">Real-time chat application built with a Go (Golang) backend and React frontend.</p>
+    <!-- Highlight Projects -->
+    <section class="mt-8">
+      <h2 class="mb-4 text-xl font-bold text-white sm:text-2xl">🗂️ Highlight Projects</h2>
+      <div class="grid gap-5 sm:grid-cols-2">
+        <a href="https://github.com/iamsrikants/realtime-chat-go-react" target="_blank" rel="noopener noreferrer" class="gh-card gh-card-hover flex items-center justify-center rounded-2xl p-4">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=iamsrikants&repo=realtime-chat-go-react&show_icons=true&line_height=27&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e" alt="realtime-chat-go-react" class="w-full rounded-lg" />
         </a>
-
-        <a href="https://github.com/iamsrikants/mern-stack-crud" target="_blank" rel="noopener noreferrer" class="glass glass-hover block rounded-2xl p-6">
-          <div class="flex items-center justify-between">
-            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs font-medium text-slate-300">Open Source</span>
-            <span class="font-mono text-xs text-teal-400">GitHub &nearr;</span>
-          </div>
-          <h3 class="mt-4 text-lg font-bold text-white">mern-stack-crud</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400">Full-stack CRUD application powered by MongoDB, Express, React, and Node.js.</p>
+        <a href="https://github.com/iamsrikants/mern-stack-crud" target="_blank" rel="noopener noreferrer" class="gh-card gh-card-hover flex items-center justify-center rounded-2xl p-4">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=iamsrikants&repo=mern-stack-crud&show_icons=true&line_height=27&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e" alt="mern-stack-crud" class="w-full rounded-lg" />
         </a>
-
-        <div class="glass glass-hover rounded-2xl p-6">
-          <div class="flex items-center justify-between">
-            <span class="rounded-md bg-emerald-500/15 px-2.5 py-1 text-xs font-medium text-emerald-300">Cross-Platform</span>
-            <span class="font-mono text-xs text-slate-500">Ionic &bull; Capacitor</span>
-          </div>
-          <h3 class="mt-4 text-lg font-bold text-white">Metacaloric, Bluegen &amp; MarriageDuniya</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400">End-to-end Web PWA, Android, and iOS applications featuring adaptive desktop/mobile navigation and API-driven architecture.</p>
-        </div>
       </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="mx-auto max-w-6xl px-6 py-10">
-      <div class="glass flex flex-wrap items-center justify-between gap-4 rounded-2xl p-6 md:p-8">
-        <div>
-          <span class="text-xs font-semibold uppercase tracking-wider text-teal-400">Education</span>
-          <h2 class="mt-1 text-xl font-bold text-white">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</h2>
-          <p class="mt-1 text-sm text-slate-400">Synergy Institute of Engineering &amp; Technology (Biju Patnaik University of Technology, Odisha)</p>
-        </div>
-        <span class="rounded-full border border-slate-700 bg-slate-800/80 px-4 py-1.5 font-mono text-sm font-semibold text-teal-300">2010</span>
-      </div>
-    </section>
+    <!-- Footer -->
+    <footer class="mt-12 border-t border-slate-800 pt-6 text-center text-xs text-slate-500">
+      <p>
+        Srikant Singh &bull; <a href="mailto:iamsrikants@gmail.com" class="text-teal-400 hover:underline">iamsrikants@gmail.com</a> &bull;
+        <a href="https://github.com/iamsrikants" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">github.com/iamsrikants</a>
+      </p>
+    </footer>
 
-    <!-- Contact Section -->
-    <section id="contact" class="mx-auto max-w-6xl px-6 pb-20 pt-10">
-      <div class="glass rounded-2xl p-8 text-center md:p-12">
-        <h2 class="text-2xl font-bold text-white sm:text-3xl">Let's Build Something <span class="gradient-text">Impactful</span></h2>
-        <p class="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-slate-400 sm:text-base">
-          Available for Go technical consulting, full-stack (React / Ionic / Capacitor) delivery, and Qt/QML or C/C++ engineering roles.
-        </p>
-        <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
-          <a href="mailto:iamsrikants@gmail.com" class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-teal-500 to-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-teal-500/20 transition hover:opacity-95">
-            iamsrikants@gmail.com
-          </a>
-          <a href="tel:+919922711461" class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900/60 px-6 py-3 text-sm font-semibold text-slate-200 transition hover:border-teal-500/50 hover:text-teal-300">
-            +91-9922711461
-          </a>
-        </div>
-        <div class="mt-6 flex flex-wrap items-center justify-center gap-6 text-sm text-slate-400">
-          <a href="https://github.com/iamsrikants" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">GitHub</a>
-          <a href="https://www.linkedin.com/in/mrsrikantsingh/" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">LinkedIn</a>
-          <a href="https://twitter.com/mrsrikantsingh" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">Twitter / X</a>
-          <a href="https://iamsrikants.github.io/" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">Website</a>
-        </div>
-      </div>
-    </section>
   </main>
-
-  <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
-    &copy; 2026 Srikant Singh &bull; Built for <a href="https://iamsrikants.github.io/" class="text-slate-400 hover:text-teal-400">iamsrikants.github.io</a>
-  </footer>
 </body>
 </html>
